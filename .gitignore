@@ -1,0 +1,17 @@
+node_modules/
+.expo/
+dist/
+coverage/
+.env
+.env.*
+!.env.example
+*.log
+*.keystore
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+.DS_Store
+android/
+ios/
